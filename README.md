@@ -55,3 +55,9 @@ This is a core implementation, not a production multi-tenant gateway: no API ser
 - test with one more provider
 
 Suggestions welcome via issues.
+
+## Verified offline walkthrough
+
+This image is a formatted capture of actual local command output. At this revision, **10 tests pass**. Routing uses a controlled provider-response fixture; no live provider calls were made. No Redis, Prometheus service, per-team budgets or cost ledger is implemented in this core.
+
+![Controlled fixture showing HTTP 429, retry and fallback](docs/media/fallback.jpg)
