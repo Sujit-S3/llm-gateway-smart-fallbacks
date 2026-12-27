@@ -2,9 +2,9 @@
 
 # 🚦 LLM Gateway with Smart Fallbacks
 
-**Provider failover · per-team budgets · rate limits · cost ledger · observability — 17 tests passing, offline demo**
+**Provider routing · bounded retries · safe fallbacks · sanitized outcomes — 10 offline tests passing**
 
-![Python](https://img.shields.io/badge/Python-111827?style=for-the-badge) ![LLM Gateway](https://img.shields.io/badge/LLM%20Gateway-111827?style=for-the-badge) ![Redis](https://img.shields.io/badge/Redis-111827?style=for-the-badge) ![Prometheus](https://img.shields.io/badge/Prometheus-111827?style=for-the-badge) ![17 tests](https://img.shields.io/badge/17%20tests-111827?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-111827?style=for-the-badge) ![LLM Gateway](https://img.shields.io/badge/LLM%20Gateway-111827?style=for-the-badge) ![Offline CLI](https://img.shields.io/badge/Offline%20CLI-111827?style=for-the-badge) ![10 tests](https://img.shields.io/badge/10%20tests-111827?style=for-the-badge)
 
 </div>
 
@@ -51,7 +51,7 @@ This is a core implementation, not a production multi-tenant gateway: no API ser
 
 ## TODO
 
-- screenshot of the Grafana dashboard
+- implement a hosted gateway with persistent budgets, rate limits and an observability dashboard before claiming those features
 - test with one more provider
 
 Suggestions welcome via issues.
