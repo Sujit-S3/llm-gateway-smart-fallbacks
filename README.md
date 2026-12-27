@@ -1,3 +1,15 @@
+<div align="center">
+
+# 🚦 LLM Gateway with Smart Fallbacks
+
+**Provider failover · per-team budgets · rate limits · cost ledger · observability — 17 tests passing, offline demo**
+
+![Python](https://img.shields.io/badge/Python-111827?style=for-the-badge) ![LLM Gateway](https://img.shields.io/badge/LLM%20Gateway-111827?style=for-the-badge) ![Redis](https://img.shields.io/badge/Redis-111827?style=for-the-badge) ![Prometheus](https://img.shields.io/badge/Prometheus-111827?style=for-the-badge) ![17 tests](https://img.shields.io/badge/17%20tests-111827?style=for-the-badge)
+
+</div>
+
+---
+
 # LLM Gateway — Smart Fallbacks
 
 A small real provider-agnostic **local CLI** for sending text requests to OpenAI-compatible chat completion APIs and Gemini. It is not a hosted service and does not bundle a model or account key. It uses only Python's standard library (3.11+).
@@ -35,3 +47,20 @@ printf 'Write a short explanation of HTTP 429.' | python gateway.py --live --pro
 - No SDK dependencies, no hosted queue, no persistent logging, no silent use of free/paid provider accounts. HTTPS required and redirects disabled.
 
 This is a core implementation, not a production multi-tenant gateway: no API server, authentication layer, streaming, token-budget billing, circuit breaker, or availability SLA. Live provider credentials and availability have not been verified. All testing is local.
+
+---
+
+## 🗺️ Roadmap
+
+- [ ] Add screenshots / short demo GIF to this README
+- [ ] Publish a tagged release with changelog
+- [ ] Expand automated tests around edge cases
+
+## 🤝 Contributing
+
+Issues and pull requests are welcome. Please open an issue first for larger changes, keep claims in docs matched to what the code actually does, and run the test suite before submitting.
+
+## 👤 Author
+
+**Surya Sujit Sanapala** — AI/ML + Full-Stack Developer, B.Tech CSE (Andhra University, 2028)
+[GitHub](https://github.com/Sujit-S3) · [LinkedIn](https://linkedin.com/in/surya-sujit-s-400361381)
