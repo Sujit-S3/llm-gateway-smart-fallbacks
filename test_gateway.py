@@ -95,6 +95,13 @@ class RoutingTests(unittest.TestCase):
                           transport=transport, sleep=lambda _: None)
         self.assertEqual(len(calls), 3)
 
+    def test_non_integer_limits_are_rejected_before_any_call(self):
+        for kwargs in ({"retries": 1.0}, {"retries": True}, {"retries": "1"},
+                       {"timeout": True}, {"timeout": "15"}, {"timeout": float("nan")}):
+            with self.assertRaisesRegex(ValueError, "retries must be"):
+                gateway.route([provider("openai")], "prompt",
+                              transport=lambda *_: self.fail(), **kwargs)
+
     def test_configuration_and_no_live_default(self):
         with self.assertRaisesRegex(ValueError, "configure OPENAI"):
             gateway.providers_from_environment("openai", {})

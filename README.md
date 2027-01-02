@@ -2,9 +2,9 @@
 
 # 🚦 LLM Gateway with Smart Fallbacks
 
-**Provider routing · bounded retries · safe fallbacks · sanitized outcomes — 10 offline tests passing**
+**Provider routing · bounded retries · safe fallbacks · sanitized outcomes — 11 offline tests passing**
 
-![Python](https://img.shields.io/badge/Python-111827?style=for-the-badge) ![LLM Gateway](https://img.shields.io/badge/LLM%20Gateway-111827?style=for-the-badge) ![Offline CLI](https://img.shields.io/badge/Offline%20CLI-111827?style=for-the-badge) ![10 tests](https://img.shields.io/badge/10%20tests-111827?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-111827?style=for-the-badge) ![LLM Gateway](https://img.shields.io/badge/LLM%20Gateway-111827?style=for-the-badge) ![Offline CLI](https://img.shields.io/badge/Offline%20CLI-111827?style=for-the-badge) ![11 tests](https://img.shields.io/badge/11%20tests-111827?style=for-the-badge)
 
 </div>
 
@@ -58,6 +58,6 @@ Suggestions welcome via issues.
 
 ## Verified offline walkthrough
 
-This image is a formatted capture of actual local command output. At this revision, **10 tests pass**. Routing uses a controlled provider-response fixture; no live provider calls were made. No Redis, Prometheus service, per-team budgets or cost ledger is implemented in this core.
+This image is a formatted capture of actual local command output from the earlier 10-test revision. At this revision, **11 tests pass**. Routing uses a controlled provider-response fixture; no live provider calls were made. No Redis, Prometheus service, per-team budgets or cost ledger is implemented in this core.
 
 ![Controlled fixture showing HTTP 429, retry and fallback](docs/media/fallback.jpg)

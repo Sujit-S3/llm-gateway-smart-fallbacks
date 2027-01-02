@@ -132,7 +132,9 @@ def route(providers: list[Provider], prompt: str, *, retries: int = 1, timeout: 
         raise ValueError("choose one or two distinct providers")
     if not isinstance(prompt, str) or not prompt.strip() or len(prompt) > MAX_INPUT:
         raise ValueError(f"prompt must contain 1–{MAX_INPUT} characters")
-    if retries not in (0, 1, 2) or not 1 <= timeout <= 60:
+    if type(retries) is not int or retries not in (0, 1, 2):
+        raise ValueError("retries must be 0–2; timeout 1–60 seconds")
+    if isinstance(timeout, bool) or not isinstance(timeout, (int, float)) or not 1 <= timeout <= 60:
         raise ValueError("retries must be 0–2; timeout 1–60 seconds")
     attempts = []
     for provider in providers:
